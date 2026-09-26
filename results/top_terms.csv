@@ -1,0 +1,46 @@
+sentiment,rank,term,weight
+negative,1,not,5.691
+negative,2,poor,4.923
+negative,3,disappointed,4.483
+negative,4,waste,3.741
+negative,5,returning,3.738
+negative,6,even,3.73
+negative,7,useless,3.692
+negative,8,not worth,3.631
+negative,9,doesn,3.414
+negative,10,never,3.414
+negative,11,money,3.364
+negative,12,not recommend,3.262
+negative,13,wouldn,3.26
+negative,14,horrible,3.26
+negative,15,stopped,3.21
+neutral,1,but,5.337
+neutral,2,three stars,3.706
+neutral,3,however,3.681
+neutral,4,okay,3.064
+neutral,5,otherwise,2.569
+neutral,6,hard to,2.472
+neutral,7,it nice,2.456
+neutral,8,except,2.431
+neutral,9,it too,2.419
+neutral,10,it little,2.407
+neutral,11,annoying,2.378
+neutral,12,had to,2.325
+neutral,13,bad battery,2.286
+neutral,14,through batteries,2.285
+neutral,15,the reason,2.247
+positive,1,great,8.015
+positive,2,love,6.647
+positive,3,perfect,5.514
+positive,4,excellent,4.911
+positive,5,good,4.572
+positive,6,nice,4.265
+positive,7,easy to,3.94
+positive,8,easy,3.88
+positive,9,awesome,3.863
+positive,10,love this,3.561
+positive,11,amazing,3.559
+positive,12,bit,3.521
+positive,13,so far,3.519
+positive,14,works,3.502
+positive,15,best,3.487

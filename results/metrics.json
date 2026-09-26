@@ -1,0 +1,54 @@
+{
+  "n_train": 21185,
+  "n_test": 519,
+  "baseline_majority": {
+    "accuracy": 0.47591522157996147,
+    "macro_f1": 0.21496953872932986
+  },
+  "sentiment_model": {
+    "accuracy": 0.7321772639691715,
+    "macro_f1": 0.6755091961134468,
+    "f1_by_class": {
+      "negative": 0.8125,
+      "neutral": 0.41624365482233505,
+      "positive": 0.7977839335180056
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "matrix": [
+        [
+          195,
+          40,
+          12
+        ],
+        [
+          26,
+          41,
+          22
+        ],
+        [
+          12,
+          27,
+          144
+        ]
+      ]
+    }
+  },
+  "star_model": {
+    "mae_stars": 0.6480589067218752,
+    "baseline_mae_predict_mean": 1.250320258771816,
+    "within_one_star": 0.9248554913294798
+  },
+  "n_reviews": 21704,
+  "star_distribution": {
+    "1": 5354,
+    "2": 4938,
+    "3": 3861,
+    "4": 3734,
+    "5": 3817
+  }
+}
