@@ -47,4 +47,4 @@ python scripts/analyze.py
 - Apply the pipeline to Nigerian e-commerce reviews (Jumia, Konga) for GadgetHub's own product range
 
 ---
-Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
+Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/data-portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
